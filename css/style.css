@@ -324,7 +324,33 @@ a:hover {
 
   .site-nav {
     justify-content: center;
-    column-gap: 1.25rem;
+    column-gap: 0.9rem;
+  }
+
+  /* Pour que tout le menu tienne sur une ligne : sans la flèche après le logo
+     Instagram (le logo suffit), et un logo un peu plus petit */
+  .site-nav__social .icon-external {
+    display: none;
+  }
+
+  .icon-instagram {
+    width: 1.45em;
+    height: 1.45em;
+  }
+}
+
+/* Très petits écrans : menu un peu plus petit et plus serré */
+@media (max-width: 24rem) {
+  .site-nav {
+    column-gap: 0.7rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 21rem) {
+  .site-nav {
+    column-gap: 0.5rem;
+    font-size: 0.8125rem;
   }
 }
 
